@@ -1,5 +1,7 @@
 # FreeQR Privacy Policy
 
+Published at https://menteses.github.io/freeqr-privacy/
+
 Public static privacy page for the FreeQR Android app. Turkish and English are included in `index.html`. The application source code is maintained separately.
 
 Privacy contact: mentesess@gmail.com
